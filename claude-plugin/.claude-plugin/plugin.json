@@ -1,8 +1,8 @@
 {
   "name": "hellosafe-travel-insurance",
   "displayName": "HelloSafe Travel Insurance",
-  "version": "1.0.0",
-  "description": "Compare travel insurance quotes for a trip and check what a bank card's travel insurance really covers. Pairs the HelloSafe Travel Insurance connector with two skills that tell Claude which details a quote needs. HelloSafe is a licensed insurance broker, paid a commission by the insurers whose policies it distributes; policies are bought by the user on hellosafe.com.",
+  "version": "1.0.1",
+  "description": "Compare travel insurance quotes for a trip and check what a bank card's travel insurance really covers. Pairs the HelloSafe Travel Insurance connector with two skills that tell Claude which details a quote needs. HelloSafe is an insurance broker registered in France with ORIAS (the national register of insurance intermediaries, orias.fr) under no. 21 008 038, and paid a commission by the insurers whose policies it distributes; policies are bought by the user on hellosafe.com.",
   "author": {
     "name": "HelloSafe",
     "url": "https://hellosafe.com"

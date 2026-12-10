@@ -19,7 +19,7 @@ The plugin runs no code on your device and has no hooks or scripts. Its only net
 
 ## About HelloSafe
 
-HelloSafe is a licensed insurance broker (ORIAS 21 008 038), paid a commission by the insurers whose policies it distributes. Privacy policy: https://hellosafe.com/privacy-policy
+HelloSafe is an insurance broker registered in France with ORIAS, the national register of insurance intermediaries, under no. 21 008 038 (verifiable at https://www.orias.fr), and authorised to distribute insurance across the European Economic Area under the freedom to provide services. It is paid a commission by the insurers whose policies it distributes. Privacy policy: https://hellosafe.com/privacy-policy
 
 ## Connector
 
