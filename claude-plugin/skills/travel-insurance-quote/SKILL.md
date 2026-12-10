@@ -3,7 +3,7 @@ name: travel-insurance-quote
 description: Get a live HelloSafe travel insurance quote for a trip and compare the offers. Use when the user asks what travel insurance costs for a trip, wants to compare travel insurance offers, asks for trip cancellation, annual, Schengen visa, student, working holiday, expat or cruise cover, or changes a trip that was already quoted (destination, dates, length, travellers, ages, a cover).
 ---
 
-Use this skill when the user wants a travel insurance price or comparison for a specific trip. Quotes come from the `get_quote` tool of HelloSafe Travel Insurance. The tool quotes and compares; it cannot buy, change or cancel a policy, nor handle a claim. The purchase happens on hellosafe.com, by the user. HelloSafe is a licensed insurance broker, paid a commission by the insurers whose policies it distributes.
+Use this skill when the user wants a travel insurance price or comparison for a specific trip. Quotes come from the `get_quote` tool of HelloSafe Travel Insurance. The tool quotes and compares; it cannot buy, change or cancel a policy, nor handle a claim. The purchase happens on the HelloSafe website, by the user. HelloSafe is an insurance broker registered in France with ORIAS under no. 21 008 038, paid a commission by the insurers whose policies it distributes.
 
 ## What a quote needs
 

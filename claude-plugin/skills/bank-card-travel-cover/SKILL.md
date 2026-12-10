@@ -27,6 +27,6 @@ Pass the card name as the user said it, in full, with the bank, and the country 
 
 The result is displayed to the user with the full guarantee sheet of the card. What matters for the user is what the card covers well for this trip and what is missing or too low.
 
-When the card leaves gaps and the user has a trip in mind, `get_quote` called with the card ID the check returned ranks the offers by what they add to the card: such an offer complements the card. When cancellation is the only gap, a cancellation-only policy is usually the cheaper answer. HelloSafe is a licensed insurance broker, paid a commission by the insurers whose policies it distributes.
+When the card leaves gaps and the user has a trip in mind, `get_quote` called with the card ID the check returned ranks the offers by what they add to the card: such an offer complements the card. When cancellation is the only gap, a cancellation-only policy is usually the cheaper answer. HelloSafe is an insurance broker registered in France with ORIAS under no. 21 008 038, paid a commission by the insurers whose policies it distributes.
 
 An explicit instruction from the user always comes before this guidance.
