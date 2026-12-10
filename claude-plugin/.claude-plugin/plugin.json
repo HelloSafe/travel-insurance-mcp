@@ -1,0 +1,14 @@
+{
+  "name": "hellosafe-travel-insurance",
+  "displayName": "HelloSafe Travel Insurance",
+  "version": "1.0.0",
+  "description": "Compare travel insurance quotes for a trip and check what a bank card's travel insurance really covers. Pairs the HelloSafe Travel Insurance connector with two skills that tell Claude which details a quote needs. HelloSafe is a licensed insurance broker, paid a commission by the insurers whose policies it distributes; policies are bought by the user on hellosafe.com.",
+  "author": { "name": "HelloSafe", "url": "https://hellosafe.com" },
+  "homepage": "https://hellosafe.com",
+  "license": "Apache-2.0",
+  "keywords": ["travel insurance", "trip insurance", "travel medical insurance", "schengen visa insurance", "trip cancellation insurance", "annual multi-trip insurance", "credit card travel insurance"],
+  "icon": "./assets/logo.png",
+  "supportUrl": "https://hellosafe.com/contact-us",
+  "privacyPolicyUrl": "https://hellosafe.com/privacy-policy",
+  "termsOfServiceUrl": "https://hellosafe.com/terms"
+}

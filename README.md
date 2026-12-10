@@ -64,3 +64,9 @@ specification, an embeddable widget and tracked links that pay commission on eac
 ## License
 
 The server is operated by HelloSafe. This repository documents how to connect to it.
+
+## Claude plugin
+
+[`claude-plugin/`](claude-plugin/) is a plugin for Claude: it pairs this server with two skills, one for
+travel insurance quotes and one for checking the travel cover of a bank card. It is licensed under
+Apache-2.0 (see [`claude-plugin/LICENSE`](claude-plugin/LICENSE)).
