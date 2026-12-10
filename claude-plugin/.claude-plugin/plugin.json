@@ -7,7 +7,7 @@
   "homepage": "https://hellosafe.com",
   "license": "Apache-2.0",
   "keywords": ["travel insurance", "trip insurance", "travel medical insurance", "schengen visa insurance", "trip cancellation insurance", "annual multi-trip insurance", "credit card travel insurance"],
-  "icon": "./assets/logo.png",
+  "icon": ".claude-plugin/icon.png",
   "supportUrl": "https://hellosafe.com/contact-us",
   "privacyPolicyUrl": "https://hellosafe.com/privacy-policy",
   "termsOfServiceUrl": "https://hellosafe.com/terms"
