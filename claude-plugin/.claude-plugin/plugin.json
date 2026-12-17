@@ -1,13 +1,13 @@
 {
   "name": "hellosafe-travel-insurance",
   "displayName": "HelloSafe Travel Insurance",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Compare travel insurance quotes for a trip and check what a bank card's travel insurance really covers. Pairs the HelloSafe Travel Insurance connector with two skills that tell Claude which details a quote needs. HelloSafe is a regulated insurance broker registered in France with ORIAS under no. 21 008 038 (category COA), supervised by the ACPR, and passported across the European Economic Area under the freedom to provide services. It is paid a commission by the insurers whose policies it distributes; policies are bought by the user on the HelloSafe website.",
   "author": {
     "name": "HelloSafe",
     "url": "https://hellosafe.com"
   },
-  "homepage": "https://hellosafe.com/travel-insurance",
+  "homepage": "https://hellosafe.com",
   "repository": "https://github.com/HelloSafe/travel-insurance-mcp",
   "documentationUrl": "https://github.com/HelloSafe/travel-insurance-mcp/tree/main/claude-plugin#readme",
   "license": "Apache-2.0",
