@@ -7,7 +7,7 @@ This plugin pairs the HelloSafe Travel Insurance connector with two skills.
 
 ## What it does
 
-Ask Claude what travel insurance costs for a trip, or whether your bank card is enough to travel. Claude calls the HelloSafe connector, which returns priced offers from licensed insurers side by side, with the offer HelloSafe recommends for the trip.
+Ask Claude what travel insurance costs for a trip, or whether your bank card is enough to travel. Claude calls the HelloSafe connector, which returns priced offers from the insurers whose policies HelloSafe distributes, side by side, with the offer HelloSafe recommends for the trip.
 
 ## What it does not do
 
@@ -19,7 +19,7 @@ The plugin runs no code on your device and has no hooks or scripts. Its only net
 
 ## About HelloSafe
 
-HelloSafe is an insurance broker registered in France with ORIAS, the national register of insurance intermediaries, under no. 21 008 038 (verifiable at https://www.orias.fr), and authorised to distribute insurance across the European Economic Area under the freedom to provide services. It is paid a commission by the insurers whose policies it distributes. Privacy policy: https://hellosafe.com/privacy-policy
+HelloSafe is an insurance broker registered in France with ORIAS, the national register of insurance intermediaries, under no. 21 008 038 (category COA, verifiable at https://www.orias.fr), supervised by the ACPR (Autorité de contrôle prudentiel et de résolution), and authorised to distribute insurance across the European Economic Area under the freedom to provide services. It is paid a commission by the insurers whose policies it distributes. Privacy policy: https://hellosafe.com/privacy-policy
 
 ## Connector
 
